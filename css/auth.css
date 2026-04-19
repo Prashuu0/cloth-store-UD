@@ -1,0 +1,109 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0a0a0a;
+    overflow: hidden;
+    position: relative;
+}
+
+.neon-bg {
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+    z-index: 0;
+}
+.neon-bg::before, .neon-bg::after {
+    content:"";
+    position:absolute;
+    width:200%;
+    height:200%;
+    background: radial-gradient(circle, #FF0000, transparent 70%);
+    top:-50%; left:-50%;
+    animation: neonMove 12s linear infinite;
+    opacity: 0.1;
+}
+.neon-bg::after {
+    background: radial-gradient(circle, #1E90FF, transparent 70%);
+    animation-duration: 18s;
+}
+@keyframes neonMove {
+    0%{transform:translate(0,0);}
+    50%{transform:translate(30px,50px);}
+    100%{transform:translate(0,0);}
+}
+
+.login-box, .register-box {
+    width: 380px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(20,20,20,0.6);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px #FF0000, 0 0 60px #1E90FF;
+    z-index: 1;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.login-box h2, .register-box h2 {
+    font-size: 30px;
+    color: #FF0000;
+    text-shadow: 0 0 10px #FF0000, 0 0 20px #1E90FF;
+    margin-bottom: 30px;
+}
+
+.login-box input, .register-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+.login-box input:focus, .register-box input:focus {
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 0 15px #FF0000, 0 0 25px #1E90FF;
+}
+
+.login-box button, .register-box button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #FF0000, #1E90FF);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 10px #FF0000, 0 0 20px #1E90FF;
+    transition: 0.4s;
+}
+.login-box button:hover, .register-box button:hover {
+    background: linear-gradient(90deg, #1E90FF, #FF0000);
+    transform: scale(1.05);
+}
+
+.login-box a, .register-box a {
+    color: #1E90FF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.login-box a:hover, .register-box a:hover {
+    color: #FF0000;
+    text-shadow: 0 0 5px #FF0000, 0 0 10px #1E90FF;
+}
+
+.login-box p, .register-box p {
+    margin-top: 15px;
+    color: #FF4500;
+    font-weight: bold;
+}

@@ -1,0 +1,125 @@
+body {
+    margin:0;
+    font-family:'Poppins', sans-serif;
+    background:#0a0a0a;
+    color:white;
+}
+
+.admin-navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:black;
+    border-bottom:2px solid red;
+}
+
+.admin-navbar h1{
+    color:red;
+}
+
+.admin-navbar a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.admin-navbar a:hover{
+    color:red;
+}
+
+.admin-dashboard{
+    padding:60px 40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,0,0,0.1);
+    border:1px solid red;
+    padding:30px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 0 20px #FF0000;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 30px #FF0000;
+}
+
+.card h2{
+    color:red;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    color:white;
+}
+
+.quick-links{
+    margin-top:40px;
+    display:flex;
+    gap:20px;
+}
+
+.quick-links a{
+    padding:12px 25px;
+    background:red;
+    text-decoration:none;
+    color:white;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.quick-links a:hover{
+    background:black;
+    color:red;
+    border:2px solid red;
+}
+
+.orders-section, .analytics-section{
+    padding:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    background:rgba(255,0,0,0.05);
+    backdrop-filter:blur(8px);
+}
+
+th, td{
+    padding:15px;
+    border-bottom:1px solid rgba(255,0,0,0.2);
+    text-align:center;
+}
+
+th{
+    background:black;
+    color:red;
+}
+
+tr:hover{
+    background:rgba(255,0,0,0.1);
+}
+
+.status.delivered{
+    color:lime;
+    font-weight:bold;
+}
+
+.status.pending{
+    color:orange;
+    font-weight:bold;
+}
